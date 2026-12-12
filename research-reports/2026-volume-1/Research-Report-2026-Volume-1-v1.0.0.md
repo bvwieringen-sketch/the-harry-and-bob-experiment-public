@@ -234,13 +234,13 @@ For that report, use the quarterly structure below and compare only measures tha
 
 ## 14. Rights, candidate license and citation
 
-### CC0 1.0 scope for this report
+### CC0 1.0 dedication for this report
 
-Barend has selected CC0 1.0 Universal as the intended reuse instrument for eligible original research documentation: reports, methods, results, appendices, and associated publication materials. If implemented for a file, CC0 is intended to allow copying, adaptation, distribution, and commercial use without a mandatory attribution condition. Bibliographic citation and credit to Barend as responsible human author remain strongly encouraged for traceability; they are not a condition of CC0 reuse, and reuse must not imply endorsement.
+Barend has dedicated the original research-documentation text in this report to the public domain under CC0 1.0 Universal, to the extent permitted by law. CC0 permits copying, adaptation, distribution, and commercial use without a mandatory attribution condition. Bibliographic citation and credit to Barend as responsible human author remain strongly encouraged for traceability; they are not a condition of CC0 reuse, and reuse must not imply endorsement.
 
-The CC0 1.0 dedication is published for the original research-documentation text in this Markdown report. It applies only to original expression and rights Barend or the project is authorized to release. It does not include third-party material, personal information, confidential or security-sensitive information, or material whose rights are not controlled. Internal raw registries are distinct from public research documentation and are not included in this public candidate; any later release requires a separate privacy and rights review.
+The dedication applies only to original expression and rights Barend or the project is authorized to release. It does not include third-party material, personal information, confidential or security-sensitive information, or material whose rights are not controlled. Internal raw registries are distinct from public research documentation and are not included in this report's dedication.
 
-The [CC0 1.0 legal code](https://creativecommons.org/publicdomain/zero/1.0/legalcode.en) provides the proposed dedication and fallback instrument. CC0 does not itself clear privacy, publicity, trademark, patent, or third-party rights.
+See the [CC0 1.0 legal code](https://creativecommons.org/publicdomain/zero/1.0/legalcode.en) and the [file-specific CC0 dedication](CC0-1.0.md). CC0 does not itself clear privacy, publicity, trademark, patent, or third-party rights.
 
 ### Existing CC BY 4.0 status for AC-004 and AC-006
 
@@ -254,7 +254,7 @@ The candidate does not cover the novels, paintings, images, banners, illustratio
 
 ### Citation
 
-For the public research library, use its [CITATION.cff](https://github.com/bvwieringen-sketch/the-harry-and-bob-experiment-public/blob/main/CITATION.cff) and GitHub’s “Cite this repository” control. For bibliographic traceability, cite Barend van Wieringen as the responsible human author and describe AI assistance in methods or acknowledgements, not as human authorship. If CC0 is later applied, this citation guidance is not an attribution condition.
+For the public research library, use its [CITATION.cff](https://github.com/bvwieringen-sketch/the-harry-and-bob-experiment-public/blob/main/CITATION.cff) and GitHub’s “Cite this repository” control. For bibliographic traceability, cite Barend van Wieringen as the responsible human author and describe AI assistance in methods or acknowledgements, not as human authorship. Under the report's CC0 dedication, this citation guidance is not an attribution condition.
 
 Suggested citation after an approved public release:
 
