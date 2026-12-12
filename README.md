@@ -27,6 +27,8 @@ Human–AI collaboration; AI agent reliability; AI sycophancy; AI project manage
 - [Corrected Zenodo version (v1.0.1)](https://doi.org/10.5281/zenodo.25132023)
 - [Earlier Zenodo version (v1.0.0)](https://doi.org/10.5281/zenodo.25131010)
 - [CC0 1.0 rights dedication for the report](research-reports/2026-volume-1/CC0-1.0.md)
+- [Working with AI — Beyond Productivity — English (12 December 2026)](https://theharryandbobexperiment.substack.com/p/beyond-productivity-the-true-cost) — includes a preliminary measurement model; its formulas remain unvalidated hypotheses.
+- [Werken met AI — Voorbij productiviteit — Nederlands (12 december 2026)](https://theharryandbobexperiment.substack.com/p/voorbij-productiviteit-wat-kost-samenwerken) — dezelfde voorlopige meetmethode in het Nederlands.
 - [Methodology / Onderzoeksmethode](METHODOLOGY.md)
 - [Research results / Onderzoeksresultaten](RESEARCH-RESULTS.md)
 - [Reader feedback / Lezersfeedback / 读者反馈](READER-FEEDBACK.md)
