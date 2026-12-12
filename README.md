@@ -21,6 +21,7 @@ Human–AI collaboration; AI agent reliability; AI sycophancy; AI project manage
 
 - [Episode 001 / Aflevering 001 / 第一集](episodes/001/README.md)
 - [Episode 004 / Aflevering 004](episodes/004/README.md)
+- [Research Report 2026 — Volume 1: public source extracts](research-reports/2026-volume-1/README.md)
 - [Methodology / Onderzoeksmethode](METHODOLOGY.md)
 - [Research results / Onderzoeksresultaten](RESEARCH-RESULTS.md)
 - [Reader feedback / Lezersfeedback / 读者反馈](READER-FEEDBACK.md)
