@@ -16,3 +16,9 @@ Onderzoeksbibliotheek over samenwerking tussen mens en AI. / 人类与人工智�
 - [AI hou van jou](https://randstad-megacity.nl/ai-hou-van-jou/)
 
 Some material remains in editorial preparation pending approval. Internal operational records are excluded.
+
+## Source maps / Bronnenkaarten
+
+- [Episode 001 — public source map / openbare bronnenkaart](episodes/001/sources.md)
+- [Episode 004 — public source notes / openbare bronnotities](episodes/004/sources.md)
+- Existing public MEGA research archive: [evidence extracts](https://github.com/bvwieringen-sketch/harry-and-bob-research/blob/main/EVIDENCE.md), [source catalogue](https://github.com/bvwieringen-sketch/harry-and-bob-research/blob/main/SOURCES.md), and [research dossiers](https://github.com/bvwieringen-sketch/harry-and-bob-research).
