@@ -54,4 +54,4 @@ Exacte totale taakduur, aantal interventies, aantal herhaalde pogingen, creditve
 
 For the study scope and reporting rules, see the public [Methodology / Onderzoeksmethode](../../METHODOLOGY.md). The article is a qualitative single-project case study; the source notes do not upgrade it into a controlled experiment.
 
-Zie de openbare [Methodology / Onderzoeksmethode](../../../METHODOLOGY.md) voor de reikwijdte en registratieregels. Het artikel is een kwalitatieve casus binnen één project; deze bronnotities maken er geen gecontroleerd experiment van.
+Zie de openbare [Methodology / Onderzoeksmethode](../../METHODOLOGY.md) voor de reikwijdte en registratieregels. Het artikel is een kwalitatieve casus binnen één project; deze bronnotities maken er geen gecontroleerd experiment van.
