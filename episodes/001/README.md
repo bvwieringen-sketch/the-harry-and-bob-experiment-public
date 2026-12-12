@@ -35,3 +35,5 @@ A Password for the Password / Een wachtwoord voor het wachtwoord / 给密码再�
 [Methodology / Onderzoeksmethode](../../METHODOLOGY.md)
 
 Translations are AI-generated and self-reviewed, not independently reviewed by native speakers.
+
+[Public source map / Openbare bronnenkaart](sources.md) — available sources and primary-record limitations.
