@@ -7,6 +7,7 @@ Public research library for a real-world investigation into human–AI collabora
 Onderzoeksbibliotheek over samenwerking tussen mens en AI. / 人类与人工智能协作研究资料库。
 
 - [Episode 001 / Aflevering 001 / 第一集](episodes/001/README.md)
+- [Episode 004 / Aflevering 004](episodes/004/README.md)
 - [Methodology / Onderzoeksmethode](METHODOLOGY.md)
 - [Research results / Onderzoeksresultaten](RESEARCH-RESULTS.md)
 - [Reader feedback / Lezersfeedback / 读者反馈](READER-FEEDBACK.md)
@@ -14,4 +15,4 @@ Onderzoeksbibliotheek over samenwerking tussen mens en AI. / 人类与人工智�
 - [Randstad Megacity](https://randstad-megacity.nl/)
 - [AI hou van jou](https://randstad-megacity.nl/ai-hou-van-jou/)
 
-Editorial preparation; publication pending approval. Internal operational records are excluded.
+Some material remains in editorial preparation pending approval. Internal operational records are excluded.
