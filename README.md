@@ -1,10 +1,16 @@
-# The Harry & Bob Experiment
+# The Harry & Bob Experiment — A Real-World Study of Human–AI Collaboration
 
-*One human. Two AI assistants. An ongoing experiment.*
+*One human. Two AI assistants. An independent, ongoing practice study.*
 
-Public research library for a real-world investigation into human–AI collaboration, initiated by Barend van Wieringen, author of the cyberpulp novel *AI hou van jou*.
+The Harry & Bob Experiment is an independent, ongoing real-world study of human–AI collaboration, initiated by Barend van Wieringen, author of the cyberpulp novel *AI hou van jou*. It documents practical cases, working methods, observations, limitations, and lessons from human–AI projects. It does not claim scientific validation or peer review.
 
 Onderzoeksbibliotheek over samenwerking tussen mens en AI. / 人类与人工智能协作研究资料库。
+
+## Research topics
+
+Human–AI collaboration; AI agent reliability; AI sycophancy; AI project management; human oversight of AI agents; AI conscience and ethics; hidden costs of AI productivity; real-world AI experiments.
+
+## Research index / Onderzoeksindex
 
 - [Episode 001 / Aflevering 001 / 第一集](episodes/001/README.md)
 - [Episode 004 / Aflevering 004](episodes/004/README.md)
