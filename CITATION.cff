@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  If you use or discuss this research library, please cite the dataset below.
+  For a reproducible reference, cite a commit-specific URL and state the date accessed.
+type: dataset
+title: "The Harry & Bob Experiment — A Real-World Study of Human–AI Collaboration"
+authors:
+  - family-names: Wieringen
+    given-names: Barend
+    name-particle: van
+abstract: >-
+  An independent, ongoing real-world practice study of human–AI collaboration.
+  The library contains project reports, appendices, methodology, observations,
+  and evidence with stated limitations. It does not claim scientific validation
+  or peer review. Barend van Wieringen initiated the project and is its
+  responsible human author. Harry (project leadership), Meneer Bob (technical
+  implementation), Moss (local WordPress development), and Jeeves (secretarial
+  coordination and independent controller role) are AI-supported project roles.
+  These assistants are not human authors and are not listed as authors in this citation.
+keywords:
+  - human–AI collaboration
+  - AI agent reliability
+  - AI sycophancy
+  - AI project management
+  - human oversight of AI agents
+  - AI conscience and ethics
+  - hidden costs of AI productivity
+  - real-world AI experiments
+repository-code: "https://github.com/bvwieringen-sketch/the-harry-and-bob-experiment-public"
+url: "https://github.com/bvwieringen-sketch/the-harry-and-bob-experiment-public"
