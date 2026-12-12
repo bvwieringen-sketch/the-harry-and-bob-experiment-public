@@ -6,6 +6,13 @@ The Harry & Bob Experiment is an independent, ongoing real-world study of human�
 
 Onderzoeksbibliotheek over samenwerking tussen mens en AI. / 人类与人工智能协作研究资料库。
 
+
+## How to cite
+
+Use GitHub's **Cite this repository** control, generated from [CITATION.cff](CITATION.cff). The citation identifies Barend van Wieringen as the responsible human author. The AI-supported project roles are documented separately in the methodology; the assistants are not human co-authors.
+
+For reproducibility, cite the immutable commit or dated release used, rather than only the moving `main` branch, and include the access date. This is an independent, ongoing practice study; no scientific validation or peer review is claimed.
+
 ## Research topics
 
 Human–AI collaboration; AI agent reliability; AI sycophancy; AI project management; human oversight of AI agents; AI conscience and ethics; hidden costs of AI productivity; real-world AI experiments.
