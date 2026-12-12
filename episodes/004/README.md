@@ -22,3 +22,5 @@
 - [E — Measurements and costs](en/appendices/E-measurements-and-costs.md)
 - [F — Evidence and limitations](en/appendices/F-evidence-and-limitations.md)
 - [G — Practical lessons](en/appendices/G-practical-lessons.md)
+
+[Public source notes / Openbare bronnotities](sources.md) — checked, privacy-screened excerpts and measurement limitations.
