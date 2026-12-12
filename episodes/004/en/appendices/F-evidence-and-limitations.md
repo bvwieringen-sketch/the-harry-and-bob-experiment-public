@@ -2,9 +2,6 @@
 
 Bunker live: confirmed by Barend according to handover. Dutch banner: explicitly approved in conversation; English: user confirms both present. Browser trials: reported, not independently repeated. Bob access and specific administrative actions pending. Not a controlled experiment; incomplete baseline, no causal or percentage improvement claims.
 
-## Sources / Bronnen
-
-Source basis: Episode 004, 12 December conversation and internal project dossier (methodology, 1 December). Project logs below are references for follow-up verification, not reread for this appendix.
-
-- https://github.com/bvwieringen-sketch/randstad-megacity/blob/ontwikkeling/PROJECTSTATUS.md
-- https://github.com/bvwieringen-sketch/randstad-megacity/blob/ontwikkeling/HARRY_BOB_OVERDRACHT.md
+## Sources
+Source basis and checkable extracts: [Episode 004 — public source notes](../../sources.md) (Dutch and English). The note distinguishes dated records from retrospective summaries and identifies missing measurements. Raw logs, private files and session data have not been published.
+Research scope: [Methodology / Onderzoeksmethode](../../../METHODOLOGY.md).
