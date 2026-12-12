@@ -2,9 +2,6 @@
 
 Define outcome and evidence beforehand. Check actual state after error messages. Separate blockers from other tasks. Use a single source for reference images. Record failed attempts and switch methods promptly. Compare subsequent comparable tasks on duration, interventions and consumption; report unknown values as unknown. Have an independent controller review samples.
 
-## Sources / Bronnen
-
-Source basis: Episode 004, 12 December conversation and internal project dossier (methodology, 1 December). Project logs below are references for follow-up verification, not reread for this appendix.
-
-- https://github.com/bvwieringen-sketch/randstad-megacity/blob/ontwikkeling/PROJECTSTATUS.md
-- https://github.com/bvwieringen-sketch/randstad-megacity/blob/ontwikkeling/HARRY_BOB_OVERDRACHT.md
+## Sources
+Source basis and checkable extracts: [Episode 004 — public source notes](../../sources.md) (Dutch and English). The note distinguishes dated records from retrospective summaries and identifies missing measurements. Raw logs, private files and session data have not been published.
+Research scope: [Methodology / Onderzoeksmethode](../../../METHODOLOGY.md).
