@@ -7,7 +7,7 @@
 **Prepared:** 12 December 2026  
 **Evidence cutoff / actual closing date:** 12 December 2026  
 **Evidence window represented:** 22 November–12 December 2026 (inclusive), the period covered by this interim report. This is a partial review; calendar year 2026 is not complete, and this date does not imply the project began on 22 November.  
-**License status:** CC0 1.0 is a non-active candidate for eligible original research documentation. The public AC-004 and AC-006 extracts remain under their existing CC BY 4.0 declaration until a replacement is correctly implemented.
+**License:** The original research-documentation text in this report is dedicated to the public domain under CC0 1.0 Universal, to the extent permitted by law. See [CC0 1.0 rights dedication](CC0-1.0.md). Third-party material, personal data, trademarks, linked works and other excluded material are not covered.
 **Responsible human author:** Barend van Wieringen. **AI-assisted preparation:** Meneer Bob prepared this report from the cited project records; the AI roles described below are not human co-authors.
 
 ---
@@ -234,19 +234,19 @@ For that report, use the quarterly structure below and compare only measures tha
 
 ## 14. Rights, candidate license and citation
 
-### Proposed CC0 1.0 scope — not active
+### CC0 1.0 scope for this report
 
 Barend has selected CC0 1.0 Universal as the intended reuse instrument for eligible original research documentation: reports, methods, results, appendices, and associated publication materials. If implemented for a file, CC0 is intended to allow copying, adaptation, distribution, and commercial use without a mandatory attribution condition. Bibliographic citation and credit to Barend as responsible human author remain strongly encouraged for traceability; they are not a condition of CC0 reuse, and reuse must not imply endorsement.
 
-This is a **publication candidate only**. CC0 is not active for this report, its PDF, or other research-library files. The candidate applies only to original expression and rights Barend or the project is authorized to release. It does not include third-party material, personal information, confidential or security-sensitive information, or material whose rights are not controlled. Internal raw registries are distinct from public research documentation and are not included in this public candidate; any later release requires a separate privacy and rights review.
+The CC0 1.0 dedication is published for the original research-documentation text in this Markdown report. It applies only to original expression and rights Barend or the project is authorized to release. It does not include third-party material, personal information, confidential or security-sensitive information, or material whose rights are not controlled. Internal raw registries are distinct from public research documentation and are not included in this public candidate; any later release requires a separate privacy and rights review.
 
 The [CC0 1.0 legal code](https://creativecommons.org/publicdomain/zero/1.0/legalcode.en) provides the proposed dedication and fallback instrument. CC0 does not itself clear privacy, publicity, trademark, patent, or third-party rights.
 
 ### Existing CC BY 4.0 status for AC-004 and AC-006
 
-The current public [rights and reuse statement](https://github.com/bvwieringen-sketch/the-harry-and-bob-experiment-public/blob/main/research-reports/2026-volume-1/RIGHTS-AND-REUSE.md) applies CC BY 4.0 only to the original text in the two named public extracts: [AC-004](https://github.com/bvwieringen-sketch/the-harry-and-bob-experiment-public/blob/main/research-reports/2026-volume-1/AC-004-results-public-extract.md) and [AC-006](https://github.com/bvwieringen-sketch/the-harry-and-bob-experiment-public/blob/main/research-reports/2026-volume-1/AC-006-results-public-extract.md). That declaration remains in effect while the CC0 candidate is prepared. It does not license this report or PDF.
+The current public [rights and reuse statement](https://github.com/bvwieringen-sketch/the-harry-and-bob-experiment-public/blob/main/research-reports/2026-volume-1/RIGHTS-AND-REUSE.md) applies CC BY 4.0 only to the original text in the two named public extracts: [AC-004](https://github.com/bvwieringen-sketch/the-harry-and-bob-experiment-public/blob/main/research-reports/2026-volume-1/AC-004-results-public-extract.md) and [AC-006](https://github.com/bvwieringen-sketch/the-harry-and-bob-experiment-public/blob/main/research-reports/2026-volume-1/AC-006-results-public-extract.md). That declaration remains in effect for the two extracts. The separate CC0 dedication for this report does not replace or revoke the permissions already granted under CC BY 4.0.
 
-If a later approved CC0 notice is implemented for those extracts, it will provide an additional no-attribution route for the covered rights; it cannot erase permissions already granted under CC BY 4.0. Creative Commons describes its public licenses as irrevocable; retain a clear record of the earlier CC BY grant in any transition. See the [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en).
+No change is made here to the extracts' existing CC BY 4.0 terms. A future CC0 dedication for those extracts would be a separate decision and cannot erase permissions already granted under CC BY 4.0. Creative Commons describes its public licenses as irrevocable; retain a clear record of the earlier CC BY grant in any transition. See the [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en).
 
 ### Exclusions and file-level application
 
@@ -277,7 +277,7 @@ Use an immutable release URL and the actual publication date in any final citati
 
 ### Source provenance and independent checkability
 
-This report was prepared using dated project records as well as the public sources above. To protect private operational material, the underlying internal files, raw AI-session outputs, preregistration, full synthetic stimuli, gold-key, and full test-run output are not included. The two linked source extracts below are retrospective, privacy-screened summaries prepared from project-held records. They are not raw records and have not been independently audited. The public [rights and reuse statement](https://github.com/bvwieringen-sketch/the-harry-and-bob-experiment-public/blob/main/research-reports/2026-volume-1/RIGHTS-AND-REUSE.md) applies CC BY 4.0 only to those two named extract files; it does not license this report or its PDF.
+This report was prepared using dated project records as well as the public sources above. To protect private operational material, the underlying internal files, raw AI-session outputs, preregistration, full synthetic stimuli, gold-key, and full test-run output are not included. The two linked source extracts below are retrospective, privacy-screened summaries prepared from project-held records. They are not raw records and have not been independently audited. The public [rights and reuse statement](https://github.com/bvwieringen-sketch/the-harry-and-bob-experiment-public/blob/main/research-reports/2026-volume-1/RIGHTS-AND-REUSE.md) applies CC BY 4.0 only to those two named extract files. This report has its separate [CC0 1.0 dedication](CC0-1.0.md).
 
 - [Public AC-004 retrospective extract](https://github.com/bvwieringen-sketch/the-harry-and-bob-experiment-public/blob/main/research-reports/2026-volume-1/AC-004-results-public-extract.md)
 - [Public AC-006 retrospective extract](https://github.com/bvwieringen-sketch/the-harry-and-bob-experiment-public/blob/main/research-reports/2026-volume-1/AC-006-results-public-extract.md)
