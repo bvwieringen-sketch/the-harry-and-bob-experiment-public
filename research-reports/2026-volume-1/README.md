@@ -2,13 +2,13 @@
 
 **The Harry & Bob Experiment — A Real-World Study of Human–AI Collaboration**  
 Interim report; evidence period 22 November–12 December 2026 (inclusive).  
-Author: Barend van Wieringen. Published 12 December 2026.
+Author: Barend van Wieringen. Corrected version 1.0.1, published 12 December 2026.
 
-- [Read the report in Markdown](Research-Report-2026-Volume-1-v1.0.0.md)
-- [Download the report as an A4 PDF](Research-Report-2026-Volume-1-v1.0.0.pdf)
+- [Read the report in Markdown](Research-Report-2026-Volume-1-v1.0.1.md)
+- [Download the report as an A4 PDF](Research-Report-2026-Volume-1-v1.0.1.pdf)
 - [CC0 1.0 rights dedication for the report files](CC0-1.0.md)
 
-The original research-documentation text in those two report files is dedicated under CC0 1.0 Universal to the extent permitted by law. Third-party material, personal data, trademarks, linked works and other content listed in the rights notice are excluded.
+Zenodo version DOI: https://doi.org/10.5281/zenodo.25132023. Concept DOI for all versions: https://doi.org/10.5281/zenodo.25131009.\n\nThe original research-documentation text in those two report files is dedicated under CC0 1.0 Universal to the extent permitted by law. Third-party material, personal data, trademarks, linked works and other content listed in the rights notice are excluded.
 
 The directory also contains two privacy-screened, retrospective source extracts supporting the report:
 
