@@ -19,6 +19,7 @@ Human–AI collaboration; AI agent reliability; AI sycophancy; AI project manage
 
 ## Research index / Onderzoeksindex
 
+- [Harry-DNA · Kopieerbare prompt en praktijklessen voor je AI (Nederlands)](HARRY-DNA.md)
 - [Episode 001 / Aflevering 001 / 第一集](episodes/001/README.md)
 - [Episode 004 / Aflevering 004](episodes/004/README.md)
 - [Research Report 2026 — Volume 1: public source extracts](research-reports/2026-volume-1/README.md)
